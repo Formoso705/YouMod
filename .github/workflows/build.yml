@@ -59,7 +59,6 @@ jobs:
           key: YouMod-16.5-SDK-${{ env.THEOS_COMMIT }}
 
       - name: Setup Theos
-        if: ${{ steps.cache-theos.outputs.cache-hit != 'true' }}
         uses: Randomblock1/theos-action@v1
         with:
           theos-src: 'https://github.com/roothide/theos'
